@@ -1,0 +1,7 @@
+!THIS IS INTENDED FOR LEARNNING PURPOSES!
+
+How to setup: 
+1: Startup a webhook
+2: Line 9 change MY_WEBHOOK_URL to your own webhook url
+3: Put this code in a live server
+4: all set up
